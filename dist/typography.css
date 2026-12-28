@@ -1,0 +1,144 @@
+:root{
+  --font-display:Archivo,Geist,system-ui,sans-serif;
+  --font-editorial:'Instrument Serif',Georgia,serif;
+  --font-text:Geist,system-ui,sans-serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,monospace;
+  --font-sans:var(--font-text);
+  --display-width-editorial:96%;
+  --serif:var(--font-editorial);--sans:var(--font-text);--mono:var(--font-mono);
+  --type-hero:clamp(4rem,1.3rem + 13vw,18rem);
+  --type-h1:clamp(3.5rem,2.25rem + 4.75vw,10rem);
+  --type-h2:clamp(2.75rem,1.75rem + 3.75vw,7.5rem);
+  --type-h3:clamp(2rem,1.35rem + 2.1vw,4.5rem);
+  --type-body-large:clamp(1.25rem,1.1rem + .5vw,1.75rem);
+  --type-body:clamp(1rem,.96rem + .14vw,1.125rem);
+  --type-caption:clamp(.625rem,.595rem + .15vw,.75rem);
+  --type-button:clamp(.875rem,.82rem + .18vw,1rem);
+  --leading-hero:.9;--leading-h1:1.02;--leading-h2:1.04;--leading-h3:1.08;
+  --leading-body-large:1.5;--leading-body:1.58;--leading-caption:1.4;--leading-button:1;
+  --tracking-hero:-.045em;--tracking-h1:-.035em;--tracking-h2:-.03em;--tracking-h3:-.03em;
+  --tracking-body-large:-.015em;--tracking-body:0;--tracking-caption:.09em;--tracking-button:0;
+  --weight-hero:700;--weight-h1:600;--weight-h2:600;--weight-h3:600;
+  --weight-body-large:500;--weight-body:400;--weight-caption:500;--weight-button:600;
+}
+body{
+  font-family:var(--font-text);font-size:var(--type-body);font-weight:400;
+  line-height:var(--leading-body);letter-spacing:var(--tracking-body);
+  font-kerning:normal;font-feature-settings:"kern" 1,"liga" 1,"calt" 1;font-synthesis:none;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+}
+:root :is(button,input,select,textarea){font-family:var(--font-text);font-size:var(--type-body);font-weight:400;letter-spacing:0}
+:root :is(em,i){font-family:var(--font-editorial);font-weight:400;font-style:italic}
+:root :is(strong,b){font-weight:600}
+:root :is(h1,h2,h3,h4){font-family:var(--font-display);font-weight:600;letter-spacing:-.03em;text-wrap:balance;overflow-wrap:break-word}
+:root h1,:root .type-h1{font-size:var(--type-h1);line-height:var(--leading-h1);letter-spacing:var(--tracking-h1)}
+:root h2,:root .type-h2{font-size:var(--type-h2);line-height:var(--leading-h2);letter-spacing:var(--tracking-h2)}
+:root :is(h3,h4),:root .type-h3{font-size:var(--type-h3);line-height:var(--leading-h3);letter-spacing:var(--tracking-h3)}
+:root p,:root .type-body{font-family:var(--font-text);font-size:var(--type-body);font-weight:400;line-height:var(--leading-body);letter-spacing:0;text-wrap:pretty;overflow-wrap:break-word}
+:root :is(.type-h1,.type-h2,.type-h3,.type-hero){font-family:var(--font-display);font-weight:600;text-transform:none;text-wrap:balance}
+:root .type-hero{font-size:var(--type-hero);font-weight:750;line-height:var(--leading-hero);letter-spacing:var(--tracking-hero)}
+:root .type-body-large{font-family:var(--font-display);font-size:var(--type-body-large);font-weight:500;line-height:var(--leading-body-large);letter-spacing:var(--tracking-body-large);text-wrap:pretty}
+:root :is(.type-caption,.mono,.section-label,.hero-kicker,.image-topline,.ascii-provenance,.ascii-caption,
+          .disc-hud,.disc-track,.playable-spec,.arcade-code,.catalogue-tag){
+  font-family:var(--font-mono);font-size:var(--type-caption);font-weight:500;
+  line-height:var(--leading-caption);letter-spacing:var(--tracking-caption);text-transform:uppercase;
+  font-variant-numeric:lining-nums tabular-nums;
+}
+:root .type-button{font-family:var(--font-text);font-size:var(--type-button);font-weight:600;line-height:1;letter-spacing:0;text-transform:none}
+:root .type-measure{max-inline-size:68ch}
+:root :is(.type-numeral,.era-year,.chronicle-year,.memory-year){
+  font-family:var(--font-display);font-weight:800;font-stretch:85%;
+  font-variant-numeric:lining-nums tabular-nums;line-height:.9;letter-spacing:-.05em;
+  margin-inline-start:-.04em;
+}
+
+:root :is(#hero-title,#footer-title){font-weight:750;line-height:var(--leading-hero);letter-spacing:var(--tracking-hero);margin-inline-start:-.04em}
+:root :is(h1,h2,h3,h4,.ledger-title) em{
+  font-family:var(--font-editorial);font-style:italic;font-weight:400;
+  font-size:1.06em;font-stretch:normal;letter-spacing:-.02em;
+}
+:root :is(.quote-text,.hero-deck,.dialog-deck,.signature-principle>p,.signature-form-name){
+  font-family:var(--font-editorial);font-weight:400;
+}
+:root :is(.note-layout h2,.section-heading h2,.worlds-heading h2,.history-chapter-heading h2,.memory-intro h2){font-size:var(--type-h2);line-height:1.06;letter-spacing:-.025em}
+:root :is(.timeline-entry h3,.exhibit-bottom h3,.history-file h3,.network-entry h4,.independent-files h4,.memory-columns h3){font-size:var(--type-h3);line-height:1.08;letter-spacing:-.03em;font-weight:600}
+:root .ledger-title{font-family:var(--font-display);font-size:clamp(2rem,1.4rem + 2.65vw,4.75rem);font-weight:600;line-height:1.08;letter-spacing:-.03em;min-inline-size:0}
+:root .ledger-title small{font-family:var(--font-mono);font-size:var(--type-caption);font-weight:500;letter-spacing:.08em;line-height:1.4}
+:root :is(.hero-deck,.note-layout>div:not(.note-copy)>p,.worlds-heading>p:not(.body-small)){
+  font-family:var(--font-editorial);font-size:clamp(1.625rem,1.1rem + 1.1vw,2.75rem);
+  font-weight:400;line-height:1.25;letter-spacing:-.01em;
+}
+:root .memory-intro>div>p:first-child{font-family:var(--font-display);font-size:var(--type-body-large);font-weight:500;line-height:1.5;letter-spacing:-.015em}
+:root .signature-principle>p{font-size:clamp(1.375rem,1.2rem + .35vw,1.75rem);line-height:1.3;letter-spacing:0}
+:root :is(.renaissance-quote,.quote-text){font-family:var(--font-editorial);font-size:clamp(2.5rem,1.6rem + 3.25vw,6.5rem);font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+:root :is(.chronicle-header h3,.signature-header h3){font-size:clamp(1.75rem,1.35rem + 1.25vw,3.25rem);font-weight:600;line-height:1.08;letter-spacing:-.03em}
+:root .chronicle-story h4{font-size:clamp(2rem,1.35rem + 1.8vw,3.5rem);font-weight:600;line-height:1.06;letter-spacing:-.03em}
+:root :is(.chronicle-story h4,.signature-story h4){font-stretch:var(--display-width-editorial)}
+:root .signature-story h4{font-size:clamp(2.125rem,1.5rem + 1.85vw,4rem);font-weight:600;line-height:1.06;letter-spacing:-.03em}
+:root .signature-form-name{font-size:clamp(1.625rem,1.25rem + .8vw,2.375rem);letter-spacing:-.01em}
+:root :is(.dialog-body h2,.sources-body h2){font-size:clamp(2.75rem,1.75rem + 3vw,6rem);font-weight:600;line-height:1.06;letter-spacing:-.025em}
+:root .sources-body h3{font-size:clamp(1.875rem,1.5rem + 1vw,3rem);line-height:1.08}
+:root .brand>span{font-family:var(--font-display);font-size:clamp(1.5rem,1.1rem + .8vw,2rem);font-weight:600;line-height:1.05;letter-spacing:-.025em}
+:root .footer-brand{font-family:var(--font-display);font-weight:600;letter-spacing:-.025em}
+:root .studio-index>button{font-family:var(--font-display);font-size:clamp(1.375rem,1.1rem + .5vw,1.75rem);font-weight:500;line-height:1.25;letter-spacing:-.02em}
+:root .mobile-nav em{font-family:var(--font-text);font-weight:500;font-style:normal;line-height:1.15;letter-spacing:-.02em}
+
+:root :is(.body-small,.note-copy p,.history-file p,.network-entry p,.independent-files p,.memory-columns p,.signature-copy,.chronicle-copy,.dialog-copy,.sources-body li){font-family:var(--font-text);font-size:var(--type-body);font-weight:400;line-height:var(--leading-body);letter-spacing:0}
+:root :is(.note-copy p,.dialog-copy,.sources-body>p){max-inline-size:68ch}
+:root :is(.quote-attribution,.history-caption,.dialog-credit,.dialog-year,.floating-preview>span){font-family:var(--font-text);font-size:var(--type-caption);font-weight:400;line-height:1.5;letter-spacing:.02em}
+:root .quote-attribution{font-style:normal;letter-spacing:.06em}
+:root :is(.era-nav a,.sound-label,.chronicle-source,.signature-work){font-family:var(--font-text);font-weight:500}
+:root :is(.era-nav a,.sound-label,.chronicle-years button){font-size:var(--type-caption);letter-spacing:.02em;line-height:1}
+:root .signature-tab{font-family:var(--font-text);font-size:var(--type-button);font-weight:500;line-height:1.3;letter-spacing:0;justify-content:flex-start}
+:root :is(.text-link,.type-button,.archival-tags button){font-family:var(--font-text);font-weight:600;letter-spacing:0}
+:root :is(.text-link,.signature-work,.dialog-close){font-size:var(--type-button)}
+:root .dialog-close{font-family:var(--font-text);font-weight:500;letter-spacing:0}
+:root .archival-tags button{font-size:var(--type-caption);letter-spacing:.06em}
+:root .chronicle-years button{font-family:var(--font-mono);font-weight:500;font-variant-numeric:lining-nums tabular-nums}
+:root .footer-bottom{font-family:var(--font-text);font-weight:400;letter-spacing:.04em;line-height:1.5}
+:root .brand small{font-family:var(--font-text);font-weight:500;line-height:1.4;letter-spacing:.05em}
+:root .studio-index button span{font-family:var(--font-text);font-size:var(--type-caption);font-weight:400;line-height:1.5;letter-spacing:.02em}
+:root :is(.chronicle-count,.loader-count,.loader-year){font-family:var(--font-display);font-weight:750;letter-spacing:-.04em}
+:root :is(.gallery-count,.scroll-progress,.signature-tab .mono){font-family:var(--font-mono);font-weight:500}
+:root :is(.chronicle-count,.loader-count,.loader-year,.gallery-count,.scroll-progress,.room-counter,
+          .disc-readout,.index-number,.history-date,.network-entry>time,[role="timer"]){
+  font-variant-numeric:lining-nums tabular-nums;
+}
+:root .era-year{font-size:clamp(5rem,3rem + 8vw,13rem)}
+:root .scroll-progress{font-size:var(--type-caption);line-height:1}
+:root .header-telemetry .scroll-progress{min-inline-size:4ch}
+:root .signature-tab .mono{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-inline-size:2ch;line-height:1}
+
+:root :is(.text-link,.type-button,.dialog-close,.chronicle-source,.signature-work,.archival-tags button,.chronicle-years button,.round-button){display:inline-flex;align-items:center;justify-content:center;line-height:1}
+:root :is(.sound-toggle,.era-nav a){display:inline-flex;align-items:center;justify-content:center;line-height:1}
+:root :is(.brand,.header-tools,.mobile-nav a,.ledger-row){align-items:center}
+:root :is(.dialog-close>span,.text-link>span,.signature-work>span:last-child){line-height:1;flex-shrink:0}
+:root .round-button{font-family:var(--font-display);font-size:1.5rem;font-weight:500}
+:root .gallery-controls .round-button{font-family:var(--font-text);font-size:1.125rem}
+:root .exhibit-bottom .round-button{font-size:1.25rem}
+:root :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),select){min-block-size:2.75rem;padding:.75rem 1rem;line-height:1.2}
+:root textarea{line-height:1.6;padding:.75rem 1rem}
+:root :is(.hero-title-row,.note-layout,.section-heading,.history-chapter-heading,.memory-intro,.memory-columns,.signature-story-content,.chronicle-story,.exhibit-bottom)>*{min-inline-size:0}
+:root :is(.history-source,.chronicle-source){text-underline-offset:.2em;text-decoration-thickness:from-font;text-decoration-skip-ink:auto}
+::selection{background:var(--accent-primary);color:var(--on-accent,var(--linen))}
+
+@media(min-width:761px) and (max-height:920px){
+  :root :is(.chronicle-copy,.signature-copy){font-size:1rem;line-height:1.52}
+  :root .chronicle-story h4{font-size:clamp(1.875rem,1.1rem + 1.5vw,2.5rem)}
+  :root .signature-story h4{font-size:clamp(2.125rem,1.2rem + 1.75vw,3rem)}
+}
+:root .chronicle.is-compact .chronicle-story h4{font-size:2rem;line-height:1.1}
+:root .signature-installation.is-compact .signature-story h4{font-size:2.375rem;line-height:1.1}
+:root .signature-installation.is-condensed .signature-story h4{font-size:2.125rem}
+@media(max-width:760px){
+  :root :is(.chronicle-copy,.signature-copy){font-size:1rem;line-height:1.52}
+  :root .chronicle.is-scroll-driven .chronicle-header h3{font-size:1.5rem;line-height:1.08}
+  :root .chronicle.is-scroll-driven .chronicle-story h4{font-size:1.875rem;line-height:1.08}
+  :root :is(.signature-story h4,.chronicle-story h4){font-size:2.125rem;line-height:1.08}
+  :root .ledger-title{font-size:clamp(2rem,1.5rem + 2vw,2.5rem);line-height:1.12}
+}
+@media(max-width:360px){
+  :root .brand>span{font-size:1.375rem}
+  :root .brand small{font-size:.6875rem;letter-spacing:.035em}
+}
