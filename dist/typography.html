@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="theme-color" content="#F2ECE1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>L’Art du Jeu — Type Specimen</title>
+  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-roman-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/exhibition-fonts.css?v=1">
+  <link rel="stylesheet" href="typography.css?v=6">
+  <link rel="stylesheet" href="theme.css?v=15">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:var(--linen);color:var(--midnight)}
+    main{max-width:1600px;margin:auto;padding:clamp(22px,4vw,80px)}
+    a{color:inherit;text-underline-offset:.2em}h1,h2,h3,p{margin:0}
+    header{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:24px;border-bottom:1px solid var(--border-hairline)}
+    section{padding-block:clamp(32px,6vw,100px);border-bottom:1px solid var(--border-hairline);min-width:0}
+    section>.type-caption{display:block;margin-bottom:24px}.sample{max-width:100%;overflow-wrap:break-word}
+    .stack>*+*{margin-top:22px}.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+    .type-hero{margin-inline-start:-.04em;font-stretch:92%;font-size:clamp(3rem,12vw,16rem)}
+    :root .specimen-editorial{font-family:var(--font-editorial);font-size:clamp(1.6rem,2.75vw,2.6rem);font-weight:400}
+    .type-button{padding:14px 20px;border:1px solid var(--burgundy);background:var(--burgundy);color:var(--linen);cursor:pointer}
+    #specimen-metrics{font-size:clamp(1.5rem,4vw,3rem);line-height:1.2;letter-spacing:-.02em}
+    .control-row{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+    .specimen-badge{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:8px 12px;border:1px solid currentColor;border-radius:999px;font-family:var(--font-mono);font-weight:500;font-size:.8125rem;line-height:1;letter-spacing:.06em}
+    input{max-width:100%;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit}
+    :focus-visible{outline:2px solid var(--burgundy);outline-offset:4px}
+    footer{padding-block:30px}.note{max-width:64ch}
+    @media(max-width:700px){.columns{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main>
+    <header class="type-caption"><span>L’Art du Jeu / Type Specimen</span><a href="/">Return to exhibition ↗</a></header>
+    <section aria-labelledby="specimen-title">
+      <span class="type-caption">Archivo 750 / Instrument Serif Italic 400</span>
+      <h1 class="type-hero sample" id="specimen-title">La French<br><em>Touch.</em></h1>
+    </section>
+    <section class="stack" aria-labelledby="hierarchy-title">
+      <span class="type-caption" id="hierarchy-title">Editorial splice</span>
+      <h2 class="type-h1 sample">A different way<br>to <em>imagine.</em></h2>
+      <h2 class="type-h2 sample">Before a signature,<br><em>a screen.</em></h2>
+      <h3 class="type-h3 sample">The drawn image</h3>
+    </section>
+    <section class="columns" aria-label="Reading and archival text samples">
+      <div class="stack">
+        <span class="type-caption">Instrument Serif 400 / Geist 400</span>
+        <p class="type-body-large type-measure specimen-editorial">From a bedroom’s first lines of code to worlds that move millions.</p>
+        <p class="type-body type-measure">There has never been just one French style. There is, however, a restless impulse: to borrow from cinema, illustration, architecture, and music—and make something that could only exist through play.</p>
+        <div class="control-row"><a class="type-button" href="/#origins">Enter the exhibition ↘</a><span class="specimen-badge">ARCHIVE / 04</span></div>
+        <label class="type-caption" for="specimen-input">Geist 400 / Input alignment</label>
+        <input id="specimen-input" type="text" value="L’exception culturelle" autocomplete="off">
+      </div>
+      <div class="stack">
+        <span class="type-caption">IBM Plex Mono 500 / Archivo tabular 800</span>
+        <p class="type-caption">FIG. 001 // POLYGON VECTOR ENGINE<br>4X CAV // 600 RPM · TRK 01<br>MORPH // 01→02</p>
+        <p class="type-numeral" id="specimen-metrics">0123456789<br>1983 / 1991 / 2026</p>
+        <p class="type-body" lang="fr">« Écrans, œuvres et jeux : l’été à L’Haÿ-les-Roses. »<br>É È Ê Ë À Â Ç Œ Ÿ · é è ê ë à â ç œ ÿ</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
