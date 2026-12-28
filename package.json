@@ -1,0 +1,13 @@
+{
+  "name": "lart-du-jeu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "L’Art du Jeu — an interactive digital museum of French video games",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs && node --test scripts/*.test.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  }
+}
