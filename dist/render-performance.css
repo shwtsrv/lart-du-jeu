@@ -1,0 +1,102 @@
+.split-line {
+    will-change: auto
+}
+
+.paper-grain {
+    contain: strict
+}
+
+.specular {
+    background: radial-gradient(circle at 50% 50%, rgb(242 236 225 / .16), transparent 65%);
+    transform: translate(calc(var(--glare-x, 50%) - 50%), calc(var(--glare-y, 50%) - 50%)) scale(1.4);
+}
+
+.hero-ascii,
+.image-distort,
+.chronicle-plot,
+.trail-grid,
+.dialog-morph {
+    contain: layout paint style
+}
+
+.custom-cursor :is(.cursor-dot,.cursor-ring),
+.dialog-morph,
+.gallery-pin.is-pinning .gallery-track {
+    backface-visibility: hidden;
+    will-change: transform, opacity
+}
+
+.headline-revealing .headline-copy,
+.headline-revealing .headline-block,
+.hero-title-entering .hero-line-text,
+.hero-title-entering .hero-line-wipe {
+    backface-visibility: hidden;
+    will-change: transform, opacity
+}
+
+@media(hover:hover) and (pointer:fine){
+    .tilt-card:hover :is(.image-distort,.specular){will-change:transform,opacity}
+}
+
+.site-header,
+.modal-backdrop {
+    backdrop-filter: none
+}
+
+.site-header {
+    background: var(--bg-primary)
+}
+
+.chronicle-plot {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    min-height: 0
+}
+
+.chronicle.is-scroll-driven .chronicle-plot {
+    height: 100%
+}
+
+.chronicle-plot>canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none
+}
+
+.gpu-plot-ready .chronicle-line,
+.gpu-plot-ready .chronicle-area,
+.gpu-plot-ready .chronicle-guide,
+.gpu-plot-ready .chronicle-bars,
+.gpu-plot-ready .chronicle-head,
+.gpu-plot-ready .chronicle-halo {
+    display: none
+}
+
+.chronicle-bars rect {
+    transform-box: fill-box;
+    transform-origin: 50% 100%
+}
+
+.section-progress-rule {
+    position: absolute;
+    top: 0;
+    left: var(--gutter);
+    right: var(--gutter);
+    height: 1px;
+    background: var(--border-hairline);
+    transform-origin: 0 50%;
+    backface-visibility: hidden
+}
+
+.js .section-rule::before {
+    display: none
+}
+
+.motion-reduced .gallery-track,
+.motion-reduced .hero-artifact,
+.motion-reduced .worlds-image {
+    will-change: auto
+}
